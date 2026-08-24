@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/ahmad-alhalwany/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0146-lru-cache](https://github.com/ahmad-alhalwany/leetcode-solutions/tree/master/0146-lru-cache) |
+| [0217-contains-duplicate](https://github.com/ahmad-alhalwany/leetcode-solutions/tree/master/0217-contains-duplicate) |
 ## Linked List
 |  |
 | ------- |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/ahmad-alhalwany/leetcode-solutions/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/ahmad-alhalwany/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/ahmad-alhalwany/leetcode-solutions/tree/master/0066-plus-one) |
+| [0217-contains-duplicate](https://github.com/ahmad-alhalwany/leetcode-solutions/tree/master/0217-contains-duplicate) |
 ## Trie
 |  |
 | ------- |
@@ -95,4 +97,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/ahmad-alhalwany/leetcode-solutions/tree/master/0067-add-binary) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/ahmad-alhalwany/leetcode-solutions/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
